@@ -2,7 +2,7 @@ const express = require('express');
 const router = express.Router();
 
 const userController = require("../controllers/userController");
-const validateUser = require('../middlewares/validateuser');
+const validateUser = require('../middlewares/validateUser');
 
 //GET Listar Todos
 router.get('/users', userController.listUsers);

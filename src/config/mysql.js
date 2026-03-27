@@ -1,15 +1,11 @@
-const mysql = require("mysql2/promise");
+﻿const mysql = require("mysql2/promise");
 
 const pool = mysql.createPool({
-    host: 'localhost',
+    host: "localhost",
     port: 3307,
-    user: 'root',
-    password: 'root',
-    database: 'loja_de_carros'
+    user: "root",
+    password: "root",
+    database: "loja_de_carros"
 });
 
-module.exports = pool; //Mysql ão precisa de conect explícito
-//singleton -> cria uma única instância de conexão de banco de dados
-// ou outras conexões, na memória, para reutilização
-
-// npm install mysql2
+module.exports = pool;

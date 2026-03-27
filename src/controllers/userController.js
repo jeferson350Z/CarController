@@ -1,6 +1,6 @@
 const userRepository = require('../repositories/userRepository');
 
-// Listar
+// Listar usuários
 async function listUsers(req, res) {
     try {
         const users = await userRepository.getAllUsers();
@@ -10,7 +10,7 @@ async function listUsers(req, res) {
     }
 }
 
-// Buscar por id
+// Buscar usuário por ID
 async function getUser(req, res) {
     try {
         const user = await userRepository.getUserById(req.params.id);
@@ -21,7 +21,7 @@ async function getUser(req, res) {
     }
 }
 
-// Criar
+// Criar novo usuário
 async function createUser(req, res) {
     try {
         const user = await userRepository.createUser(req.body);
@@ -31,7 +31,7 @@ async function createUser(req, res) {
     }
 }
 
-// Atualizar
+// Atualizar usuário existente
 async function updateUser(req, res) {
     try {
         const user = await userRepository.updateUser(req.params.id, req.body);
@@ -42,7 +42,7 @@ async function updateUser(req, res) {
     }
 }
 
-// Deletar
+// Deletar usuário
 async function deleteUser(req, res) {
     try {
         const result = await userRepository.deleteUser(req.params.id);
